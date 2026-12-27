@@ -181,9 +181,9 @@ CVE Hunting
 ## 🔥 Latest Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#5486](https://github.com/cardano-foundation/cardano-wallet/pull/5486) in [cardano-foundation/cardano-wallet](https://github.com/cardano-foundation/cardano-wallet)
-2. ❗ Opened issue [#12](https://github.com/whogotpwned/omafile/issues/12) in [whogotpwned/omafile](https://github.com/whogotpwned/omafile)
-3. 🔒 Closed issue [#9](https://github.com/whogotpwned/omafile/issues/9) in [whogotpwned/omafile](https://github.com/whogotpwned/omafile)
+1. 💪 Opened PR [#54](https://github.com/AyushKr2003/omacale/pull/54) in [AyushKr2003/omacale](https://github.com/AyushKr2003/omacale)
+2. 🗣 Commented on [#53](https://github.com/AyushKr2003/omacale/issues/53#issuecomment-8119282899) in [AyushKr2003/omacale](https://github.com/AyushKr2003/omacale)
+3. 💪 Opened PR [#5486](https://github.com/cardano-foundation/cardano-wallet/pull/5486) in [cardano-foundation/cardano-wallet](https://github.com/cardano-foundation/cardano-wallet)
 <!--END_SECTION:activity-->
 
 <sub>Auto-updated every 6 hours by GitHub Actions.</sub>
